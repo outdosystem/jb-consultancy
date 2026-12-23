@@ -1,0 +1,106 @@
+/* ==========================================================================
+   JB Consultancy — Responsive Layout Rules
+   Tested across 1920px, 1440px, 1024px, 768px, 375px, 320px
+   ========================================================================== */
+
+/* Large Desktop (>= 1400px) */
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1280px;
+  }
+}
+
+/* Tablet & Laptop (<= 991.98px) */
+@media (max-width: 991.98px) {
+  :root {
+    --header-height: 76px;
+  }
+
+  .primary-nav,
+  .header-action {
+    display: none;
+  }
+
+  .mobile-toggle {
+    display: inline-flex;
+  }
+
+  .brand-logo {
+    height: 64px;
+  }
+
+  .hero-scroll-cue {
+    display: none;
+  }
+}
+
+/* Mobile (<= 767.98px) */
+@media (max-width: 767.98px) {
+  .section-pad {
+    padding-block: 3.5rem;
+  }
+
+  .hero-cinematic {
+    padding-top: calc(var(--header-height) + 2rem);
+    padding-bottom: 3.5rem;
+    min-height: 92svh;
+  }
+
+  .display-hero {
+    font-size: clamp(2.15rem, 8.5vw, 2.75rem);
+  }
+
+  .display-section {
+    font-size: clamp(1.75rem, 6.8vw, 2.25rem);
+  }
+
+  .display-statement {
+    font-size: clamp(1.9rem, 7vw, 2.5rem);
+  }
+
+  .pillar-row {
+    grid-template-columns: 2.5rem 1fr;
+    gap: 0.75rem;
+  }
+
+  .fee-table th,
+  .fee-table td {
+    padding: 0.9rem 0.75rem;
+    font-size: 0.9rem;
+  }
+
+  .service-quicknav-list {
+    gap: 0.35rem 1.25rem;
+  }
+}
+
+/* Small Mobile (<= 375px & 320px) */
+@media (max-width: 399.98px) {
+  :root {
+    --header-height: 70px;
+  }
+
+  .brand-logo {
+    height: 58px;
+  }
+
+  .btn-gold,
+  .btn-outline-gold,
+  .btn-outline-dark {
+    width: 100%;
+    padding-inline: 1rem;
+  }
+
+  .mobile-nav-link {
+    font-size: 1.45rem;
+  }
+
+  .enquiry-panel {
+    padding: 1.25rem;
+  }
+
+  .map-placeholder-frame {
+    padding: 1.5rem;
+    min-height: 300px;
+  }
+}

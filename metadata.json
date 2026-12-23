@@ -1,0 +1,6 @@
+{
+  "name": "JB Consultancy — Property Liaisoning & Consultancy Services",
+  "description": "JB Consultancy is a property liaisoning and consultancy firm based in Bathinda, Punjab, offering Land & Revenue, Property & Registry, CLU & Colony, RERA, and Municipal documentation and coordination services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
